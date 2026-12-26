@@ -11,7 +11,7 @@
 [![RyzenHV](https://img.shields.io/badge/Virtualization-RyzenHV%200.7.8-6E40C9?style=flat-square)](https://github.com/OverlordDev/ryzen-hypervisor.framework/releases/tag/v0.7.8)
 [![Docker](https://img.shields.io/badge/Docker-Desktop%204.97.0-2496ED?style=flat-square&logo=docker&logoColor=white)](#installation-summary)
 
-[Installation Summary](#installation-summary) · [Benchmarks](#cinebench-2026) · [Setup Guide](#1-prepare-the-installer) · [Kexts](#3-add-the-kexts) · [RyzenHV](#6-enable-ryzenhv-optional)
+[Installation Summary](#installation-summary) · [Benchmarks](#cinebench-2026) · [Screenshots](#screenshots) · [Setup Guide](#1-prepare-the-installer) · [Kexts](#3-add-the-kexts) · [RyzenHV](#6-enable-ryzenhv-optional)
 
 </div>
 
@@ -40,6 +40,23 @@ I wanted to see how much I could do on this small Lenovo using just the graphics
 | Single thread | Multiple threads | MP ratio |
 | ---: | ---: | ---: |
 | **286 pts** | **2,680 pts** | **9.38×** |
+
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="assets/about-this-mac.png" alt="About This Mac — iMac Pro, 3.6 GHz AMD Ryzen 7 PRO 4750G, AMD Radeon RX Renoir Graphics 2 GB, 64 GB DDR4, macOS Sequoia 15.8.5" height="420" />
+      <br />
+      <sub><strong>About This Mac</strong></sub>
+    </td>
+    <td align="center">
+      <img src="assets/system-settings-about.png" alt="System Settings General About — macOS Sequoia 15.8.5, G27Q20 27-inch 2560x1440 display, Sequoia SSD" height="420" />
+      <br />
+      <sub><strong>System Settings → General → About</strong></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
